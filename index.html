@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon premier site</title>
+<style>
+  body { font-family: Georgia, serif; background: #faf6f1; color: #2b1d1d; max-width: 640px; margin: 0 auto; padding: 48px 20px; line-height: 1.6; }
+  h1 { color: #6d1a2a; font-size: 2rem; margin-bottom: 0.2em; }
+  .sub { color: #8a6e6e; margin-top: 0; }
+  .card { background: #fff; border: 1px solid #e8dcd4; border-radius: 10px; padding: 20px 24px; margin-top: 28px; }
+  button { font: inherit; background: #6d1a2a; color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; margin: 4px 6px 4px 0; cursor: pointer; }
+  button:hover { background: #8c2638; }
+  #res { margin-top: 12px; font-weight: bold; min-height: 1.6em; }
+  footer { margin-top: 40px; font-size: 0.85rem; color: #8a6e6e; }
+</style>
+</head>
+<body>
+  <h1>🍷 Mon premier site</h1>
+  <p class="sub">Publié avec GitHub Pages</p>
+
+  <div class="card">
+    <p><strong>Question :</strong> quel est le cépage principal des vins rouges de Bourgogne ?</p>
+    <button onclick="rep(false)">Merlot</button>
+    <button onclick="rep(true)">Pinot noir</button>
+    <button onclick="rep(false)">Syrah</button>
+    <div id="res"></div>
+  </div>
+
+  <footer>Ce site vient du dépôt <em>test-github</em>.</footer>
+
+<script>
+  function rep(ok) {
+    document.getElementById('res').textContent = ok
+      ? '✅ Bravo, c\'est le pinot noir !'
+      : '❌ Raté : c\'est le pinot noir.';
+  }
+</script>
+</body>
+</html>
